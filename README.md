@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Maria-Emiliana Marina
 
-<!--
-**powervnc/powervnc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Big Data master’s student interested in data science, machine learning, and building practical software. My projects include predictive modeling, real-time data processing, and mobile and web applications.
 
-Here are some ideas to get you started:
+## Data Science & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Earthquake Classification and Regression](https://github.com/powervnc/Earthquake-Classification-and-Regression--Machine-Learning-) — explores classification and regression approaches for earthquake-related data, from data analysis. Includes models created from scratch and models imported from scikit-learn.
+- [Titanic Passenger Survival Prediction](https://github.com/powervnc/Titanic-Case-Study-Data-Analysis-and-ML-) — a data analysis and machine-learning case study focused on predicting passenger survival.
+- [Brain Tumor Classification with ResNet-50](https://github.com/powervnc/TorchResNet50BrainTumorDataset) — applies deep learning to MRI image classification.
+- [Flower Classification with ResNet-50](https://github.com/powervnc/TorchResNet50Flowers102) — image classification using the Flowers-102 dataset.
+
+## Data Engineering
+
+- [Stack Overflow Streaming Analytics](https://github.com/powervnc/kafka-stackoverflow) — a Kafka-based pipeline that processes activity in real time and computes live analytics.
+
+## Application Development
+
+- [Flower Glossary Flutter App](https://github.com/powervnc/Flower-Glossary-Flutter-Frontend) — a cross-platform app with offline support, synchronization, and real-time updates.
+- [Flower Glossary Spring Boot Backend](https://github.com/powervnc/Flower-Glossary-Springboot-Backend) — the backend service for the Flower Glossary app.
+- [ArtShop](https://github.com/powervnc/ArtShop-ReactNode) — a web shop built with React and Node.js.
+
+## Technologies
+
+Python · PyTorch · Kafka · Flutter · Java · Spring Boot · JavaScript
