@@ -10,7 +10,7 @@ I’m a Big Data master’s student interested in data science, machine learning
 - [Flower Classification with ResNet-50](https://github.com/powervnc/TorchResNet50Flowers102) — image classification using the Flowers-102 dataset.
 
 ## Data Engineering
-
+- [CTPDoneRight](https://github.com/powervnc/CTPDoneRight) — a Big Data pipeline for public transportation in Cluj-Napoca using Kafka, PySpark and Delta Lake. My contributions focused on batch processing, feature engineering and machine learning for improving vehicle arrival time predictions.
 - [Stack Overflow Streaming Analytics](https://github.com/powervnc/kafka-stackoverflow) — a Kafka-based pipeline that processes activity in real time and computes live analytics.
 
 ## Application Development
